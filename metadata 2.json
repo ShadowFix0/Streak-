@@ -1,0 +1,5 @@
+{
+  "name": "Streak Master - ستريك ماستر",
+  "description": "A Snapchat-style streak tracker with iOS Web Push notification support via OneSignal. Maintain multiple streaks and receive daily motivation.",
+  "requestFramePermissions": []
+}
